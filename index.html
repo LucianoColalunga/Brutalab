@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bruta lab. — Terrazo, vidrio y hierro</title>
+  <meta name="description" content="Diseñamos y creamos mobiliario y objetos a partir de la experimentación con materiales recuperados. Combinamos terrazo, vidrio y hierro para dar forma a piezas con identidad propia.">
+  <meta name="theme-color" content="#3a3835">
+  <meta name="color-scheme" content="light">
+  <meta name="format-detection" content="telephone=no">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Bruta lab.">
+  <meta property="og:title" content="Bruta lab. — Lo que ves es lo que es.">
+  <meta property="og:description" content="Mobiliario y objetos de terrazo con vidrio reciclado y hierro. Configurá tu pieza: elegí el terrazo y el color del hierro.">
+  <meta property="og:image" content="og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mesa redonda de terrazo verde con base de hierro negro y el logotipo bruta lab.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/hero-mesa-musgo.avif" as="image" type="image/avif" fetchpriority="high">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- Sprite de logos e íconos (íconos: Phosphor Icons, licencia MIT) -->
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-wordmark" viewBox="0 0 981 185"><path fill="currentColor" fill-rule="evenodd" d="M796.9 .4l-.4.3v89.5 89.5l.4.2c.3.2 15.1.4 24.4.3.9 0 .9 0 .9-7.8 0-4 0-7.5.1-7.7.2-.8.5-.6 3.4 2.3 4.6 4.7 8.2 7.3 13.9 10.2 1.1.5 2.1 1 2.2 1 .1 0 .5.1.9.3.8.4 1.9.8 3.8 1.4.7.2 1.7.6 2.2.7 1 .4 4.7 1.3 6.8 1.7 4.9.8 4.5.8 12.9.8 7.1 0 8.2-.1 9.6-.3.9-.2 2.5-.5 3.6-.6 1.1-.2 2.5-.5 3.1-.7.7-.2 1.8-.5 2.5-.6 9.5-2.5 20.4-9.3 26.3-16.6.7-.8 1.5-1.7 1.7-1.9.2-.2.6-.7.9-1.1.3-.5.8-1.2 1-1.5.3-.4.8-1.2 1.2-1.8l.7-1.1v-47.6-47.6l-1.1-1.6c-4.3-6.5-10.6-12.5-16.8-16.2-1.5-.9-7.5-3.9-7.8-3.9-.1 0-.7-.2-1.2-.5-.6-.3-1.1-.5-1.2-.5-.2 0-.5-.1-.7-.3-.3-.1-1.2-.4-1.9-.5-.8-.2-1.7-.5-2-.6-.3-.1-1.3-.4-2.2-.5-.8-.2-2-.4-2.5-.5-2.7-.7-10.4-1.3-14.8-1.2-3.5.1-10.5.8-11.4 1.1-.2.1-1.3.3-2.3.5-1 .2-2.3.5-2.8.7-.6.2-1.6.4-2.3.6-1.1.3-1.8.5-5 1.7-5.9 2.3-12.8 7-17.9 12.4-2.1 2.2-2.5 2.5-2.8 1.6 0-.2-.1-12.3-.1-26.9 0-24.8 0-26.5-.3-26.7-.5-.4-24.5-.3-25 0m-170.6.9l-.3.3v89.4c0 49.2 0 89.6.1 89.7.2.5-1.4.5 24.4.5.3 0 .7-.2.8-.4.4-.3.6-178.7.2-179.2-.3-.6-1.1-.6-12.9-.6-11.1 0-11.9 0-12.3.3m-623.4.7c-.2 0-.4.1-.5.3-.3.4-.3 179.2 0 179.5.1.2 3.2.2 12.6.2h12.5l.2-.4c.3-.3.3-1.3.3-7.8 0-6.3 0-7.5.2-7.6.4-.3.3-.4 3.4 2.8 2.6 2.6 4.3 4 8 6.7.7.5 2.4 1.5 5.2 3 .2.2 1 .5 1.7.8.7.3 1.7.7 2.2.9.5.3 1.4.6 2 .8.6.1 1.5.4 2 .6 7.2 2.6 19.8 3.9 27.9 3 7.2-.9 9.3-1.3 14.3-2.9 2.1-.7 2.7-.9 3.8-1.4.6-.3 1.2-.5 1.3-.5.7 0 6.6-3.3 9.4-5.3 8.8-6.1 16.9-16.7 20.9-27.1.2-.7.6-1.8.9-2.5.8-2.3 2.3-7.3 2.7-9.3.2-.7.5-2 .7-3 .2-1.1.5-2.6.6-3.4.1-.8.3-1.9.4-2.6.1-.6.3-2.1.4-3.5.1-1.3.2-3.6.3-5 .5-6.1 0-19.4-.7-23.1-.2-.7-.4-2.1-.5-3.1-.5-3.5-1.8-8.6-3.3-13.4-.3-1-.9-2.6-1.7-4.4-.4-.9-.8-1.9-.9-2.3-1.5-3.6-4.8-9.2-8.4-13.9-1.3-1.7-7-7.4-8.7-8.7-3.2-2.4-5.9-4.2-6.2-4.2-.1 0-.7-.4-1.4-.9-1.2-.7-3.7-1.9-4.7-2.2-.2-.1-.6-.3-1-.5-2.3-1.2-8.9-3-14.4-3.8-5.5-.9-15.3-.9-20.6 0-4 .6-8.5 1.5-9.1 1.8-.2.1-.8.4-1.5.6-8.2 2.3-15.5 6.8-22 13.4-1.4 1.4-2.6 2.6-2.7 2.6-.5 0-.5-.5-.5-27 0-25 0-26.5-.3-26.8-.3-.4-23.1-.7-24.8-.4m361.8 2.8c-.4.3-.5.9-.6 2.8-.2 2.8-.4 6.2-.6 8-.1.8-.3 3.6-.4 6.2-.2 2.6-.3 5.6-.4 6.5-.1 1-.3 3.4-.4 5.3-.2 3.3-.3 3.6-.6 4l-.4.3-21.8.1c-15.1 0-22 .1-22.1.2-.1.1-.2 14.2-.2 45.9l-.1 45.8-.6 2.9c-2 10.8-7 17.6-16 22.1-9.2 4.6-23.5 5.5-32.6 2-.3-.2-1.1-.5-1.7-.7-3.7-1.4-8.4-5.2-10.7-8.7-1-1.4-2.5-4.4-2.5-4.8 0-.1-.1-.4-.3-.7-.4-.9-1.5-5.4-1.8-7.7-.5-4.3-.6-7.5-.6-51.4 0-42.7 0-44.4-.3-44.6-.5-.5-24.5-.4-25 0l-.3.3v49.7c.1 53 .1 52.6.9 55.6.1.6.3 1.5.4 2.2.2 1.1.8 3.4 1.4 5.2.2.4.4 1.1.5 1.5.5 1.5 2.1 5 2.9 6.2.2.3.6 1.1 1 1.7 3.1 5.3 8.1 10.4 13.8 14.2 1.6 1.1 6.8 3.8 7.7 4 .3.1 1 .3 1.7.6 1.7.6 4.4 1.4 5.3 1.6.4 0 1.3.2 2 .4 1.1.3 2.8.5 7.9 1 4.4.4 14.2-.1 17.6-1 .7-.2 1.6-.4 2-.4.7-.1 1.4-.3 4.3-1.2.8-.2 3.2-1 5.1-1.8 5.1-2 10.5-5.6 15-10.3 3.3-3.2 3.1-3.4 3.1 4.8v6.2l.4.5.5.4h12c12.1 0 12.1 0 12.4-.4.3-.3.3-1.6.4-59.8l.1-59.5.4-.3c.4-.4.8-.4 9-.4h8.7l.4.4.4.5v43.5c0 24 .1 44.6.2 46 .4 7.4 2.8 14.5 6.5 19.3 2.9 3.7 9.5 8.4 13.9 10 .4.2 1.2.4 1.7.6 1.1.5 2.7 1 4 1.3.5.2 1.6.5 2.5.7 3.6.9 12.1 1.5 16.9 1.1 3.2-.3 7.7-.8 8.2-1 .3-.1 1.2-.4 2.1-.5.9-.2 1.9-.5 2.3-.6.3-.2 1.1-.4 1.6-.6 1.8-.5 3.6-1.4 4.2-1.9l.6-.6v-10.6c0-12.7.2-11.7-2.7-10.2-7.2 3.6-17.8 4.4-25 1.8-6.7-2.3-10.4-6.8-11-13.3-.1-1.5-.2-14-.1-43.7v-41.5l.4-.3c.4-.4.9-.4 18.2-.4h17.8l.4-.4c.5-.6.5-20 0-20.5l-.3-.4h-17.9c-17-.1-18-.1-18.3-.4-.3-.3-.3-1.2-.4-16.3v-16l-.4-.3c-.5-.3-22.2-.5-22.7-.2m122.2 31.3c-6.7.4-16.3 2.5-20.9 4.6-.6.2-1.2.5-1.3.5-.1 0-.6.1-1 .4-.4.2-1.5.7-2.3 1.1-.9.3-2 .9-2.5 1.2-.5.3-1.7 1-2.7 1.6-9 5.2-15.4 13.2-18 22.8-.2.6-.5 1.5-.6 1.9-.2.4-.4 1.4-.5 2.1-.1.7-.4 2.2-.6 3.2-.2 1.1-.4 3.1-.4 4.5l-.1 2.6.3.3c.7.4 23.8.4 24.3 0 .3-.3.4-.7.5-2.6.1-1.3.3-2.7.5-3 .1-.4.3-1.3.4-2 .1-.7.4-1.7.6-2.2.9-2.1 1.6-3.5 2-4 .2-.3.5-.7.6-1 .4-.8 3.6-4 5-4.9 3.7-2.5 9.4-4.5 14.3-5 .8-.1 2.1-.3 2.8-.4 7.8-.9 21.1.4 25.4 2.6.2.2.9.4 1.5.7 1.6.5 4.7 2.7 6.4 4.4 4.2 4.1 6 9.1 6.3 16.9.2 4.1 0 4.4-2.2 4.8-.7.1-1.7.3-2.2.4-.5.1-1.8.4-2.8.6-1.1.2-2.2.4-2.5.5-.3.1-1.3.3-2.2.5-2.5.4-4.9.9-6.5 1.3-.8.2-2.1.5-3 .6-.9.1-1.8.3-2.1.4-.3.1-1.5.4-2.7.6-2.4.4-4.8.9-7.4 1.5-1.1.2-2.4.5-3 .6-.7.1-1.6.3-2.1.4-.5.1-1.6.4-2.6.6-3.9.7-9 1.8-11 2.4-.7.2-1.9.5-2.6.7-3 .8-7.5 2.4-11.6 4.1-13.7 5.7-24.4 16.3-27.4 27.1-.2.6-.4 1.3-.5 1.6-.1.3-.3 1.3-.5 2.2-.2 1-.4 2.2-.5 2.8-.8 3.5-.1 14.4 1.1 17.7.2.5.5 1.4.6 2 1.6 6.6 10 17 16.3 20.1.5.3 1 .6 1.2.7.4.3 4.1 2.2 5.4 2.7 2 .7 3.1 1.1 3.6 1.4.3.1 1.1.3 1.7.4.6.1 1.4.3 1.7.5.4.1 1.3.4 2.1.5.9.1 1.9.4 2.4.5 4.6 1.3 21.4 1.3 26.4 0 .5-.1 1.4-.3 2.1-.4 1.3-.3 4.4-1 5.8-1.5.6-.2 1.4-.5 1.8-.6 1.5-.5 3.7-1.4 6.4-2.8.9-.5 1.9-1 2.2-1.1 3-1.5 7.4-4.8 11-8.3 2.5-2.4 3.2-2.8 3.4-2.1.1.1.1 3.4.1 7.2 0 6.8 0 6.9.4 7.3l.3.4h11.7 11.6l.5-.4.4-.5v-49.6c0-28-.1-50.5-.2-51.6-.3-3.9-.5-6.2-.8-7-.1-.5-.3-1.6-.5-2.4-.2-.9-.5-2-.7-2.4-.2-.5-.5-1.4-.7-2.1-1.3-4.4-4.9-9.8-9.2-14.1-2.7-2.6-3-2.9-6.4-5.2-1.8-1.2-7.8-4.4-8.3-4.4-.1 0-.6-.2-.9-.3-2.1-1.1-9.3-3.1-13.2-3.7-1.1-.2-2.8-.4-3.6-.6-3.8-.6-14.1-.7-20.3-.3m235-.2c-4 .3-5.7.5-8.1.8-2.8.5-6.4 1.3-8.4 1.8-.6.2-1.6.5-2.2.7-5.6 1.5-12.8 4.9-17.4 8.2-2 1.5-5.4 4.3-6.2 5.3-2.2 2.6-2.8 3.4-3.9 5-1.1 1.7-3.4 6.1-3.6 7.1-.1.2-.3.7-.4 1-.4.7-1.2 3.4-1.6 5.6-.2 1.1-.5 2-.5 2.1-.3.4-1 8.6-.8 9.1.2.5.9.6 12.6.5 13.8 0 12.3.2 12.5-2.3.3-4.1 1.5-8.7 2.9-10.8 2.3-3.6 3.7-5.1 6.1-6.7 1.9-1.3 5.9-3.3 6.6-3.3.1 0 .6-.2 1.2-.4 1.4-.6 5.4-1.4 7.8-1.6 1.1-.1 2.6-.3 3.4-.3 2-.2 7.9-.2 9.9 0 .9.1 2.7.2 4 .4 1.4.1 2.8.3 3.1.5.4.1 1.2.3 1.9.4 4.1.7 10.7 4.1 13.1 6.9 3.9 4.3 5.5 9 5.7 16.4.2 4.7.5 4.4-5.8 5.6-.7.2-2.2.5-3.2.7-1 .2-2.4.5-3 .6-.7.1-1.6.3-2.2.4-.5.1-1.8.4-2.8.6-1 .2-2.2.4-2.7.5-.4.2-1.2.3-1.6.4-.5 0-1.4.2-2.1.4-.7.2-2.1.5-3 .6-3 .6-5.2 1.1-6.7 1.4-.8.2-2.1.5-3 .6-.9.1-1.8.3-2.1.4-.3.1-1.6.4-2.8.6-2.8.5-4.1.8-7.1 1.5-1.3.3-2.5.6-2.7.6-.1 0-.7.1-1.2.3-.6.2-2.1.6-3.5 1-1.4.4-3 .9-3.6 1.1-.6.2-1.4.5-1.8.6-1.3.4-3.1 1.1-3.5 1.4-.3.1-.8.3-1.1.4-.8.3-8 3.8-8.8 4.4-.4.2-.9.6-1.3.8-2.6 1.3-8 6-11.6 10-2.2 2.5-5.6 8.6-6.4 11.4-.2.6-.4 1.5-.6 1.9-1.3 3.9-1.9 15.1-1 19.2 1.1 4.8 1.4 6.1 2.2 7.8.2.4.4.9.4 1 0 .4 1.1 2.6 2.2 4.4 3.3 5.5 9.3 11.1 14.7 13.9.7.4 1.4.8 1.5.9.4.2 5 2.3 5.6 2.4.3.1.8.2 1 .3 4.1 2.1 19 3.8 26.8 3.1 1.1-.1 2.8-.2 3.8-.3 6.1-.6 14.1-2.8 19.8-5.6 5-2.4 10.6-6.5 14.7-10.6 2.4-2.4 2.4-2.4 2.4 6.1v6.7l.4.5.4.4h11.7 11.7l.3-.4.3-.4v-49.6c0-47.7 0-54.2-.5-56.8-.6-3.6-1.6-7.6-2.4-9.2-.2-.5-.4-1-.4-1.1 0-.4-2.3-4.7-3.3-6.3-2.3-3.3-5.3-6.7-7.7-8.5-.6-.6-1.6-1.3-2-1.6-2.5-2-7.3-4.7-10.1-5.7-2.9-1.1-4.4-1.7-5.4-1.9-.6-.2-1.3-.4-1.5-.5-1-.6-9.9-2.2-13.5-2.5-2-.2-13.8-.4-15.6-.3m-518 2.3c-.8 0-2.2.2-3 .4-.8.1-2.1.4-2.8.5-1.6.2-4.1.9-5.6 1.5-.6.2-1.3.4-1.5.5-.5.1-1.9.7-4.6 2.1-4.9 2.4-9.1 5.9-12.2 9.7-3 3.9-2.9 4.1-2.9-5.6 0-7.1 0-7.3-.3-7.6-.3-.4-.6-.4-12.3-.4-11.8 0-12 0-12.4.4-.3.3-.5 140.5-.2 141.1.1.1.4.3.7.3.9.3 24.3 0 24.6-.2.1-.2.2-8.7.3-45.5.1-49.3 0-46.6 1.1-51.1 2-9 6.9-14.9 15.3-18.6 1.4-.6 4.2-1.5 5.2-1.7.5-.1 1.7-.3 2.5-.5 2.4-.5 8.5-.8 16.3-.8h6.7l.5-.4.4-.5v-11.6-11.7l-.4-.2c-.4-.3-12.2-.4-15.4-.1m654.2 20.1c-.7 0-2.3.3-5.5.8-.9.1-2.1.4-2.6.5-.6.2-1.5.5-2.1.6-4 1-9.9 4.2-13.1 7.1-.8.7-1.5 1.3-1.8 1.5-1.2.8-5 6-6.2 8.5-2.5 5.1-3.6 9.6-4.4 17.9-.5 4.8-.2 27.4.3 31.8 1.8 13.2 6.6 21.4 16.4 27.6 7.2 4.7 19.8 7.1 29.6 5.8.7-.1 1.9-.3 2.8-.4 8.4-1 18.3-6.5 22.7-12.7.3-.5 1-1.4 1.5-2 .8-1.3 4.3-8 4.3-8.5 0-.2.2-.9.5-1.6.5-1.3 1.3-3.9 1.5-5.2.1-.4.3-1.4.5-2.2.2-.7.5-2.6.7-4 .2-1.5.4-3.6.6-4.6 1.1-8.7-.1-25.8-2.2-32.1-.1-.5-.4-1.4-.6-2-.4-1.6-1.1-3.4-1.5-4.2-.2-.4-.3-.8-.3-.9 0-.8-2.4-4.9-4.4-7.8-1.2-1.6-4.4-5.1-5.7-6-4-3-7.8-5-11.4-6-.5-.1-1.6-.4-2.4-.6-.7-.2-2.2-.5-3.3-.7-1.1-.1-2.3-.3-2.8-.4-1-.2-10-.4-11.1-.2m-796.2 1.9c-.7 0-1.7.2-2.2.3-.4.1-1.6.3-2.5.5-1 .2-2.2.5-2.8.7-.5.1-1.2.3-1.6.4-.3.1-.9.3-1.3.5-.4.2-1 .4-1.2.5-2 .4-7.9 4.1-10.8 6.6-4.2 3.7-7.8 9.6-9.3 15.2-.2.7-.5 1.6-.7 2.2-.2.5-.4 1.4-.4 1.8-.1.5-.3 1.9-.6 3.1l-.4 2.3v16.5c0 12.8 0 16.8.2 17.9.4 2.6 1 5.9 1.3 6.8.2.5.4 1.3.5 1.8 1.8 6.8 7.1 14.2 13.2 18.1.5.4 1.4 1 1.9 1.3 1.1.7 4.3 2.3 4.7 2.3.1 0 .6.2 1 .4.5.2 1.5.6 2.2.8.8.1 1.6.4 1.7.5 2 1 10.7 1.8 17 1.5 3.9-.2 9.2-1 10.2-1.6.2 0 .9-.3 1.5-.4 5.6-1.5 11.9-5.7 15.7-10.5 4.4-5.6 7.8-13.3 8.9-20.2.1-.9.4-2.1.5-2.6 1-4.1 1.5-16.9 1-22.8-.1-1.7-.3-3.9-.4-4.9-.5-4.8-1.9-11-4-16.7-1.3-3.7-4.8-9.1-7.8-12.1-2.8-2.9-7.9-6.3-10.6-7.2-.4-.1-1.1-.4-1.5-.6-.4-.2-1-.4-1.3-.5-.3-.1-1.2-.3-1.9-.5-.7-.2-2.2-.6-3.3-.8-1-.2-2.2-.4-2.6-.5-1-.2-12.5-.3-14.3-.1m462.3 46.2c-.4.1-1.5.4-2.3.5-.9.2-2.2.4-2.9.6-.7.2-1.8.4-2.5.5-.7.1-1.9.4-2.7.6-.9.2-1.9.4-2.4.5-.4.1-1.5.3-2.4.5-.9.2-2 .4-2.4.5-.8.1-2.1.4-6.2 1.3-1 .2-2.3.5-3 .6-.6.1-1.7.3-2.4.5-.7.2-1.8.4-2.5.5-.7.1-1.9.4-2.7.6-.9.2-1.9.4-2.4.5-.4 0-1.3.2-2 .4-.6.2-1.6.4-2.1.5-4.6.8-12.3 3.9-16 6.3-7.2 4.8-10.2 10.5-10.2 18.9 0 7.1 2 11.5 6.9 15.4 9.7 7.8 31.6 8.8 45.1 2 10.1-5 15.5-12.6 17.3-24l.5-2.8.1-11.9c0-13.6.1-12.7-1.3-12.7-.4 0-1.1.1-1.5.2m232.2.1c-.6.2-1.9.4-2.8.6-.9.1-2.1.4-2.7.6-.5.1-1.4.3-1.8.4-.5 0-1.6.3-2.6.5-1 .2-2.3.5-3.1.6-.7.2-2.4.5-3.6.8-1.3.3-3.2.6-4.1.8-1 .2-2.6.6-3.6.8-1 .2-2.4.5-3 .6-.7.1-1.6.3-2.2.5-.5.1-1.4.3-1.9.4-.5 0-1.4.2-2.1.4-.6.2-1.9.4-2.7.6-.9.1-1.9.3-2.2.4-.3.1-1.4.4-2.3.6-3.4.8-5.1 1.3-9.1 2.8-13.3 5.1-19.9 17.2-15.9 29.3 1.1 3.2 4.4 7.7 6.4 8.8.3.1.7.4.9.6 1.8 1.5 8.6 4.1 12.3 4.6.9.2 2.3.4 3 .5 5.5.9 15.7.3 21.6-1.4 1.9-.6 3.5-1.1 5.6-2 2.8-1.1 7.7-4.4 10.1-6.8 4.5-4.4 7.7-11 8.5-17.7.5-4.6.6-6 .6-16.3 0-12.8.2-11.9-3.3-11"/><circle fill="currentColor" cx="962" cy="165.5" r="17"/></symbol>
+    <symbol id="i-mark" viewBox="0 0 128 168"><path fill="currentColor" fill-rule="evenodd" d="M.5 .2c-.1 0-.3.2-.3.3-.1.2-.1 37.9-.1 83.8.1 74 .1 83.5.3 83.6.1 0 1.5.1 3.2.1h3.1l.3-.3.3-.4v-83.3c0-79.2-.1-83.4-.3-83.6-.2-.3-.3-.3-3.2-.3-1.7 0-3.2 0-3.3.1m30.1-.1c-.2 0-.4.2-.5.3-.2.3-.2 10.2-.2 83.4v83.2l.3.3.3.4h5c2.7 0 5.1 0 5.2 0 .2 0 .4-.2.5-.4.2-.3.2-4 .3-75.6l.1-75.2.3-.3c.3-.2 1-.2 16.8-.2 17.3 0 18 0 19.3.5.4.2 1.1.4 1.7.5.6.1 1.3.4 1.7.6.4.2.9.4 1.1.5.3 0 .7.2 1 .4.2.1.7.4 1 .5.3.1.7.4.9.6.2.1.6.3.8.4.3.1.7.3.9.5.2.2.5.5.7.7 1.8 1.1 4.7 4.2 5.4 5.4.1.2.3.4.4.5.1 0 .3.3.5.6.1.4.3.7.4.8.1.1.4.5.6 1 .1.5.4.9.5 1 .1.1.3.5.4.9.1.3.4.9.6 1.1.2.3.4.9.5 1.7.2.6.4 1.3.4 1.5 1 1.9 1.1 11.4.1 13.2-.1.3-.4 1-.5 1.6-.1.7-.3 1.3-.5 1.6-.2.3-.4.8-.5 1.2-.1.3-.4.8-.5 1.1-.2.2-.4.6-.5.9-.1.3-.3.6-.5.7-.2.2-.4.5-.5.8-.2.3-.4.7-.5.8-.2.2-.4.5-.5.8-.2.4-4.1 4.3-5 5-.3.2-.7.5-1.1.7-.3.1-.7.4-.8.5-.1.2-.5.4-.8.6-.4.2-.9.4-1.1.6-.3.1-.7.3-1 .4-.4.2-.8.4-1 .5-.2.2-.7.4-1.1.4-.3.1-1 .3-1.4.5-.5.3-1.1.4-1.8.5-.7.1-1.4.2-1.6.4-1.1.4-1.7.4-15.7.3-3.3-.1-7.1-.1-8.4-.2-2.5-.1-2.8 0-3 .4-.3.4-.2 28.8 0 28.9.2.2 14.8.4 24.3.3 4.5 0 5.4.1 6.3.5.3.1.9.2 1.5.3.7.1 1.3.3 1.9.6.4.2 1 .4 1.2.5.3 0 .7.2 1 .4.2.1.7.4 1.1.6.3.1.7.3.8.5.1.1.4.3.7.5.4.1.8.4.9.5.9.8 4.1 4 4.3 4.3.7 1.2 1.1 1.8 1.3 2 .2.2.4.5.5.8.1.4.3.8.4 1 .3.4.5 1 1.3 3.1.1.4.2 1.2.3 1.9.1.7.2 1.5.3 1.8.2 1.2.3 2.8.1 4-.2.6-.3 1.7-.4 2.4-.1 1.1-.2 1.6-.5 2.2-.2.4-.3.9-.3 1 0 .3-.5 1.4-.7 1.7-.2.2-.4.7-.5 1-.1.4-.4.9-.6 1.1-.2.3-.4.6-.4.6 0 .1-.2.3-.4.6-.2.3-.5.7-.7.9-.3.6-3.5 3.7-4.2 4.1-.3.2-.5.4-.6.5 0 .1-.4.3-.7.5-.4.2-.8.4-.9.5-.1.1-.5.3-.9.4-.4.2-1 .5-1.2.7-.3.1-.8.3-1.1.4-.3 0-1 .2-1.4.4-1.7.7-1.4.7-21.1.7-9.5-.1-11.5-.1-11.6.1-.3.2-.3 25.6 0 26.1l.1.3h4c2.1 0 9.1.1 15.5.2 12.4.1 13.4.1 16.2-.5.9-.1 2.2-.3 2.8-.4.8-.1 1.7-.3 2.4-.5.6-.2 1.4-.4 1.9-.5.5-.1 1.1-.3 1.5-.4.3-.2 1-.4 1.4-.5.5-.1 1.1-.3 1.5-.6.3-.2.8-.4 1.3-.5.5-.1.9-.2 1.1-.4.2-.2.7-.4 1-.5.4-.2.8-.4 1-.5.2-.2.7-.4 1-.5.4-.2.8-.4.9-.5.2-.1.6-.3.9-.5.4-.2.7-.4.8-.5.1-.2.5-.4.8-.5.4-.2.8-.4.9-.6.2-.1.5-.4.7-.5.3-.1.5-.3.6-.4.1-.2.4-.4.7-.5.3-.1.7-.4.9-.6.2-.3.7-.6 1-.9.5-.4 2.7-2.3 3.4-3 1.3-1.3 3.4-3.6 3.6-3.9.2-.4.5-.7 1.2-1.5.3-.2.6-.7.7-1 .1-.3.3-.6.5-.7.1-.1.3-.4.4-.7.1-.3.4-.6.5-.7.2-.1.4-.5.6-.9.6-1.1 1.2-2.1 1.4-2.4.2-.2.4-.6.6-1 .1-.5.4-.9.5-1.1.1-.2.3-.6.4-1 .2-1 .2-1.1.6-1.4.1-.2.3-.7.4-1.2.1-.4.3-1 .5-1.2.2-.2.4-.9.6-1.8.1-.8.4-1.6.5-1.9.2-.4.3-1 .5-2.1.1-.9.3-2.1.4-2.5.4-1.4.5-3.9.5-8.3-.1-3.9-.1-4-.5-5.8-.2-1-.4-2.3-.5-2.9-.1-.7-.2-1.3-.4-1.8-.2-.3-.4-1.1-.5-1.7-.1-.6-.3-1.3-.5-1.6-.1-.2-.4-.9-.5-1.4-.2-.6-.4-1.3-.6-1.5-.1-.2-.3-.7-.5-1.1-.1-.4-.3-.8-.4-.9-.1-.1-.4-.5-.5-1-.2-.4-.4-.9-.5-1-.1-.1-.4-.5-.5-1-.2-.4-.5-.9-.6-1-.1-.1-.3-.4-.4-.8-.2-.3-.4-.7-.5-.8-.1-.1-.4-.4-.5-.7-.2-.4-.4-.7-.5-.8-.2-.1-.4-.4-.5-.6-.1-.3-.4-.6-.5-.7-.2-.2-.4-.4-.5-.6-.2-.4-1.8-2.3-3.8-4.3-1.1-1.3-4.2-4.1-4.6-4.2-.3-.1-.5-.4-.6-.5-.2-.2-.4-.5-.6-.6-.3-.1-.6-.3-.8-.5-.6-.4-1.6-1.1-2.2-1.4-.3-.2-.6-.4-.7-.5-.1-.1-.5-.3-.9-.5-.3-.1-.7-.4-.8-.5-.1-.2-.5-.4-.8-.5-.4-.2-.8-.4-1-.5-.2-.2-.7-.4-1.1-.5-.4-.2-.9-.4-1.1-.5-.2-.2-.7-.4-1-.5-1-.2-1.1-.6-.5-1 1.4-.8 6.7-6.1 7.6-7.4.1-.3.4-.6.5-.7.1-.1.3-.3.4-.6.1-.2.3-.5.5-.7.3-.4.9-1.3 1.4-2.1.2-.3.4-.7.5-.8.2-.2.4-.6.6-1.1.1-.4.4-.9.5-1 .1-.1.3-.5.4-.9.2-.3.4-.8.6-1 .1-.3.3-.8.4-1.3.1-.4.4-1 .6-1.3.1-.3.4-1.1.5-1.7.2-.6.4-1.3.5-1.5.1-.2.3-1.2.4-2.1.2-.9.4-2.1.5-2.7.6-2.5.6-8.3-.1-11.1-.1-.4-.2-1.5-.3-2.3-.2-.8-.4-1.7-.5-2-.1-.3-.4-1.1-.5-1.7-.1-.7-.3-1.3-.5-1.5-.1-.2-.4-.9-.5-1.5-.2-.6-.5-1.3-.7-1.5-.1-.3-.3-.7-.3-.9-.1-.3-.3-.7-.5-1.1-.3-.3-.5-.7-.5-.9-.1-.2-.3-.5-.4-.7-.2-.1-.5-.6-.7-1-.1-.4-.4-.7-.5-.8-.1-.1-.3-.4-.5-.7-.6-1.1-1.4-2.2-1.5-2.2-.1 0-.2-.3-.4-.5-.1-.3-.6-.9-1.1-1.3-.5-.5-1.1-1.2-1.4-1.6-.4-.4-1-1-1.3-1.3-.4-.3-.8-.7-1-.9-.1-.1-.3-.3-.4-.3-.1-.1-.4-.4-.7-.7-.6-.6-.9-.8-1.9-1.5-.3-.2-.7-.5-.8-.6-.1-.2-.4-.4-.7-.5-.3-.1-.6-.3-.7-.5-.1-.2-.5-.4-.7-.5-.3-.1-.8-.4-1-.6-.3-.2-.7-.4-.9-.5-.2-.1-.5-.2-.7-.4-.1-.1-.6-.4-1-.5-.4-.2-.9-.5-1.2-.6-.3-.2-.8-.4-1.1-.5-.4-.1-.9-.3-1.1-.5-.3-.1-.8-.3-1.3-.4-.4-.1-1-.4-1.3-.5-.3-.2-.9-.4-1.3-.5-.4-.1-1.4-.3-2.1-.5-.8-.3-1.7-.5-2.6-.6-.8-.1-1.7-.2-2-.3-.4-.1-.8-.3-1-.4-.4-.1-44.2-.3-45.2-.2m-15.1.2l-.2.1v83.5c0 82 0 83.5.2 83.7l.2.3h3.2c2.9 0 3.1 0 3.3-.2l.3-.3v-83.4-83.4l-.3-.3c-.2-.2-.6-.2-3.3-.2-1.7 0-3.2.1-3.4.2m54.2 24.8c-.8.1-1.5.2-1.8.4-.3.1-.9.3-1.3.4-.8.3-3.2 1.4-4 1.9-2.2 1.5-5.1 4.6-5.5 6.1-.2.3-.4.8-.5 1-.2.1-.4.6-.5 1-.2.5-.4 1-.5 1.3-.4.8-.6 2.4-.6 4.9 0 3 .1 4.4.6 5.3.2.4.5 1.1.6 1.5.1.4.2.7.3.8.1 0 .3.4.5.8.2.5.4.9.6 1 .1.1.3.4.4.7.3.5.4.6 2.2 2.5.6.6 1.4 1.3 1.7 1.4.2.1.5.4.6.5.2.1.5.4.9.5.3.1.8.3 1 .5.2.1.7.4 1 .5.3.1.8.2.9.4.5.3.7.3 2.7.6 2 .3 3.9.3 5.3.2.5-.1 1.3-.2 1.9-.3.5-.1 1.1-.2 1.4-.4.2-.1.7-.3 1.2-.5.5-.1 1-.4 1.1-.5.2-.1.6-.3.9-.5.4-.2.7-.4.8-.5.1-.2.4-.4.7-.5.2-.1.7-.4.9-.7.3-.3.6-.5.7-.6.5-.5 2.2-2.3 2.2-2.4 0-.1.2-.3.4-.6.2-.2.5-.7.6-1.1.1-.3.3-.6.4-.7.3-.2.4-.6.6-1.2 0-.3.2-.7.4-1 .5-.9 1-4.8.7-7-.3-3.1-.3-3.4-.6-4-.2-.3-.5-.9-.5-1.2-.1-.3-.3-.7-.5-1-.2-.2-.4-.6-.5-.9-.1-.3-.4-.9-.7-1.2-.3-.4-.7-.9-.9-1.2-.6-.7-2-2.2-2.1-2.2-.1 0-.4-.2-.7-.4-1-.9-1.8-1.4-2.4-1.6-.4-.2-.8-.4-1-.5-.2-.2-.7-.4-1-.5-.3-.1-1-.3-1.5-.5-1.4-.5-4-.7-7.1-.5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M2.5 8h10.5M9 3.75 13.25 8 9 12.25" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-caret-left" viewBox="0 0 256 256"><path fill="currentColor" d="M165.66,202.34a8,8,0,0,1-11.32,11.32l-80-80a8,8,0,0,1,0-11.32l80-80a8,8,0,0,1,11.32,11.32L91.31,128Z"/></symbol>
+    <symbol id="i-caret-right" viewBox="0 0 256 256"><path fill="currentColor" d="M181.66,133.66l-80,80a8,8,0,0,1-11.32-11.32L164.69,128,90.34,53.66a8,8,0,0,1,11.32-11.32l80,80A8,8,0,0,1,181.66,133.66Z"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 256 256"><path fill="currentColor" d="M187.58,144.84l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88,40,40,0,0,0,40-40A8,8,0,0,0,187.58,144.84ZM152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155l14.61-9.74,23,11.48A24,24,0,0,1,152,176ZM128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 256 256"><path fill="currentColor" d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 256 256"><path fill="currentColor" d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 256 256"><path fill="currentColor" d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></symbol>
+  </svg>
+
+  <header class="nav" id="inicio">
+    <div class="nav__inner container">
+      <a class="nav__logo" href="#inicio" aria-label="Bruta lab. — Inicio">
+        <svg viewBox="0 0 128 168" aria-hidden="true" focusable="false"><use href="#i-mark"/></svg>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <svg class="nav__toggle-open" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg>
+        <svg class="nav__toggle-close" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-close"/></svg>
+        <span class="sr-only">Menú</span>
+      </button>
+      <nav class="nav__menu" id="menu-principal" aria-label="Principal">
+        <ul class="nav__list">
+          <li><a href="#configurador">Configurador</a></li>
+          <li><a href="#material">Material</a></li>
+          <li><a href="#proceso">Proceso</a></li>
+          <li><a href="#coleccion">Colección</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- HERO -->
+    <section class="hero" aria-label="Presentación">
+      <div class="hero__inner container">
+        <h1 class="hero__title">
+          <span class="sr-only">Bruta lab.</span>
+          <svg class="hero__wordmark" viewBox="0 0 981 185" aria-hidden="true" focusable="false"><use href="#i-wordmark"/></svg>
+        </h1>
+        <div class="hero__copy">
+          <p class="hero__tagline">Lo que ves es lo que es.</p>
+          <p class="hero__materials">Terrazo <span aria-hidden="true">·</span> Vidrio <span aria-hidden="true">·</span> Hierro</p>
+          <p class="hero__text">Diseñamos y creamos mobiliario y objetos a partir de la experimentación con materiales recuperados. Combinamos terrazo, vidrio y hierro para dar forma a piezas con identidad propia.</p>
+          <a class="btn btn--slate hero__cta" href="#configurador">Personaliza tu pieza<svg class="i-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <picture class="hero__media">
+        <source type="image/avif" srcset="assets/img/hero-mesa-musgo.avif">
+        <img src="assets/img/hero-mesa-musgo.webp" width="795" height="596" alt="Mesa redonda de terrazo Musgo con base de hierro negro, junto a una silla de madera y un florero con ramas de olivo." fetchpriority="high" decoding="async">
+      </picture>
+    </section>
+
+    <!-- 01 HÁBITAT -->
+    <section class="section habitat" id="habitat" aria-labelledby="habitat-titulo">
+      <div class="container">
+        <p class="label">01/ Hábitat</p>
+        <h2 class="h2 h2--terra" id="habitat-titulo">Diseño para habitar</h2>
+        <p class="subhead">Un material, múltiples espacios.</p>
+        <div class="habitat__grid">
+          <picture class="habitat__img habitat__img--living">
+            <source type="image/avif" srcset="assets/img/habitat-living.avif">
+            <img src="assets/img/habitat-living.webp" width="449" height="557" alt="Living con una mesa auxiliar de terrazo verde y hierro negro junto a un sillón." loading="lazy" decoding="async">
+          </picture>
+          <div class="habitat__side">
+            <picture class="habitat__img habitat__img--kitchen">
+              <source type="image/avif" srcset="assets/img/habitat-cocina.avif">
+              <img src="assets/img/habitat-cocina.webp" width="791" height="416" alt="Cocina con revestimiento de mosaicos de terrazo verde detrás de la mesada." loading="lazy" decoding="async">
+            </picture>
+            <p class="habitat__text">Texturas y colores que dan vida a cada espacio. El terrazo se convierte en un recurso de diseño capaz de aportar identidad, carácter y nuevas formas de expresión.</p>
+            <a class="link-arrow habitat__link" href="#coleccion">Explorá la colección<svg class="i-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 CONFIGURADOR -->
+    <section class="section configurador" id="configurador" aria-labelledby="config-titulo">
+      <div class="container">
+        <p class="label label--light">02/ Configurador</p>
+        <h2 class="display display--center" id="config-titulo">
+          <span class="display__line">Cada pieza es única.</span>
+          <span class="display__line display__line--terra">La tuya también.</span>
+        </h2>
+        <p class="config__intro">Combiná materiales y creá una versión propia.</p>
+
+        <form class="config" id="configurador-form" action="#" novalidate>
+          <fieldset class="config__products">
+            <legend class="sr-only">Elegí la pieza</legend>
+            <ul class="config__product-list">
+              <li><input class="config__radio" type="radio" name="producto" id="p-mesita" value="mesita" checked><label class="config__product" for="p-mesita">Mesita</label></li>
+              <li><input class="config__radio" type="radio" name="producto" id="p-plato" value="plato"><label class="config__product" for="p-plato">Plato decorativo</label></li>
+              <li><input class="config__radio" type="radio" name="producto" id="p-estante-individual" value="estante-individual"><label class="config__product" for="p-estante-individual">Estante individual</label></li>
+              <li><input class="config__radio" type="radio" name="producto" id="p-estante-doble" value="estante-doble"><label class="config__product" for="p-estante-doble">Estante doble</label></li>
+              <li><input class="config__radio" type="radio" name="producto" id="p-posavasos" value="posavasos"><label class="config__product" for="p-posavasos">Posavasos x6</label></li>
+              <li><input class="config__radio" type="radio" name="producto" id="p-mosaicos" value="mosaicos"><label class="config__product" for="p-mosaicos">Mosaicos</label></li>
+            </ul>
+          </fieldset>
+
+          <div class="config__stage" id="config-stage">
+            <picture class="config__pic is-active">
+              <source type="image/avif" srcset="assets/img/config-mesita-tiza-negro.avif">
+              <img src="assets/img/config-mesita-tiza-negro.webp" width="624" height="416" alt="Mesita de terrazo Tiza con hierro Negro." loading="lazy" decoding="async">
+            </picture>
+          </div>
+
+          <div class="config__panel">
+            <h3 class="config__title">Materiales</h3>
+
+            <fieldset class="config__group">
+              <legend class="config__legend">Terrazo</legend>
+              <div class="swatches swatches--terrazo">
+                <input class="config__radio" type="radio" name="material" id="m-tiza" value="tiza" checked><label class="swatch swatch--tiza swatch--light" for="m-tiza" title="Tiza"><span class="sr-only">Tiza</span></label>
+                <input class="config__radio" type="radio" name="material" id="m-basalto" value="basalto"><label class="swatch swatch--basalto" for="m-basalto" title="Basalto"><span class="sr-only">Basalto</span></label>
+                <input class="config__radio" type="radio" name="material" id="m-terracota" value="terracota"><label class="swatch swatch--terracota" for="m-terracota" title="Terracota"><span class="sr-only">Terracota</span></label>
+                <input class="config__radio" type="radio" name="material" id="m-porfido" value="porfido"><label class="swatch swatch--porfido" for="m-porfido" title="Pórfido"><span class="sr-only">Pórfido</span></label>
+                <input class="config__radio" type="radio" name="material" id="m-musgo" value="musgo"><label class="swatch swatch--musgo" for="m-musgo" title="Musgo"><span class="sr-only">Musgo</span></label>
+              </div>
+              <p class="config__value" id="material-nombre" aria-hidden="true">Tiza</p>
+            </fieldset>
+
+            <fieldset class="config__group" id="grupo-hierro">
+              <legend class="config__legend">Hierro</legend>
+              <div class="swatches swatches--hierro">
+                <input class="config__radio" type="radio" name="hierro" id="h-blanco" value="blanco"><label class="swatch swatch--blanco swatch--light" for="h-blanco" title="Blanco"><span class="sr-only">Blanco</span></label>
+                <input class="config__radio" type="radio" name="hierro" id="h-negro" value="negro" checked><label class="swatch swatch--negro" for="h-negro" title="Negro"><span class="sr-only">Negro</span></label>
+                <input class="config__radio" type="radio" name="hierro" id="h-bordo" value="bordo"><label class="swatch swatch--bordo" for="h-bordo" title="Bordó"><span class="sr-only">Bordó</span></label>
+              </div>
+              <p class="config__value" id="hierro-nombre" aria-hidden="true">Negro</p>
+            </fieldset>
+
+            <a class="btn btn--terra config__buy" id="config-comprar" href="https://wa.me/5493513428616?text=Hola%20Bruta%20lab.%21%20Quiero%20comprar%20mi%20dise%C3%B1o%3A%20Mesita%20de%20terrazo%20Tiza%20con%20hierro%20Negro." target="_blank" rel="noopener noreferrer">Comprar mi diseño<svg class="i-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg><span class="sr-only"> (abre WhatsApp en una pestaña nueva)</span></a>
+            <p class="sr-only" id="config-estado" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 03 MATERIAL -->
+    <section class="section material" id="material" aria-labelledby="material-titulo">
+      <div class="container">
+        <p class="label">03/ Material</p>
+        <h2 class="display" id="material-titulo">El material lo es todo.</h2>
+        <p class="material__text">El terrazo combina fragmentos de vidrio reciclado con cemento y pigmentos para crear superficies resistentes y llenas de personalidad. Cada mezcla da lugar a una textura única, donde los materiales recuperados se convierten en parte del diseño.</p>
+        <ul class="material__list">
+          <li class="mat-card">
+            <picture>
+              <source type="image/avif" srcset="assets/img/material-tiza.avif">
+              <img src="assets/img/material-tiza.webp" width="246" height="449" alt="Textura del terrazo Tiza." loading="lazy" decoding="async">
+            </picture>
+            <div class="mat-card__info"><h3 class="mat-card__name">Tiza</h3><p class="mat-card__desc">Piedra caliza clara</p></div>
+          </li>
+          <li class="mat-card">
+            <picture>
+              <source type="image/avif" srcset="assets/img/material-basalto.avif">
+              <img src="assets/img/material-basalto.webp" width="246" height="449" alt="Textura del terrazo Basalto." loading="lazy" decoding="async">
+            </picture>
+            <div class="mat-card__info"><h3 class="mat-card__name">Basalto</h3><p class="mat-card__desc">Roca volcánica</p></div>
+          </li>
+          <li class="mat-card">
+            <picture>
+              <source type="image/avif" srcset="assets/img/material-porfido.avif">
+              <img src="assets/img/material-porfido.webp" width="246" height="449" alt="Textura del terrazo Pórfido." loading="lazy" decoding="async">
+            </picture>
+            <div class="mat-card__info"><h3 class="mat-card__name">Pórfido</h3><p class="mat-card__desc">Roca azul grisácea</p></div>
+          </li>
+          <li class="mat-card">
+            <picture>
+              <source type="image/avif" srcset="assets/img/material-musgo.avif">
+              <img src="assets/img/material-musgo.webp" width="246" height="449" alt="Textura del terrazo Musgo." loading="lazy" decoding="async">
+            </picture>
+            <div class="mat-card__info"><h3 class="mat-card__name">Musgo</h3><p class="mat-card__desc">Verde apagado</p></div>
+          </li>
+          <li class="mat-card">
+            <picture>
+              <source type="image/avif" srcset="assets/img/material-terracota.avif">
+              <img src="assets/img/material-terracota.webp" width="246" height="449" alt="Textura del terrazo Terracota." loading="lazy" decoding="async">
+            </picture>
+            <div class="mat-card__info"><h3 class="mat-card__name">Terracota</h3><p class="mat-card__desc">Tierra cocida</p></div>
+          </li>
+        </ul>
+        <div class="material__cta">
+          <p class="material__kicker">Del material al objeto</p>
+          <a class="link-arrow link-arrow--sage" href="#proceso">Descubrí el proceso<svg class="i-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 PROCESO -->
+    <section class="section proceso" id="proceso" aria-labelledby="proceso-titulo">
+      <div class="container">
+        <p class="label">04/ Proceso</p>
+        <h2 class="h2 h2--terra" id="proceso-titulo">Del vidrio al objeto.</h2>
+        <p class="subhead subhead--sm">La transformación del vidrio reciclado en nuevas formas de diseño.</p>
+        <ol class="proceso__grid">
+          <li class="step">
+            <picture class="step__img">
+              <source type="image/avif" srcset="assets/img/proceso-01-vidrio-reciclado.avif">
+              <img src="assets/img/proceso-01-vidrio-reciclado.webp" width="390" height="260" alt="Botellas y descartes de vidrio recuperados." loading="lazy" decoding="async">
+            </picture>
+            <h3 class="step__title">01/ Vidrio reciclado</h3>
+            <p class="step__text">El proceso comienza con la recuperación de botellas y otros descartes de vidrio, a través de puntos de recolección y aportes de personas cercanas a Bruta.</p>
+          </li>
+          <li class="step">
+            <picture class="step__img">
+              <source type="image/avif" srcset="assets/img/proceso-02-molido.avif">
+              <img src="assets/img/proceso-02-molido.webp" width="390" height="260" alt="Fragmentos de vidrio molido." loading="lazy" decoding="async">
+            </picture>
+            <h3 class="step__title">02/ Molido</h3>
+            <p class="step__text">El vidrio se fragmenta hasta el tamaño exacto.</p>
+          </li>
+          <li class="step">
+            <picture class="step__img">
+              <source type="image/avif" srcset="assets/img/proceso-03-mezclado.avif">
+              <img src="assets/img/proceso-03-mezclado.webp" width="390" height="260" alt="Mezcla de vidrio, cemento y pigmentos." loading="lazy" decoding="async">
+            </picture>
+            <h3 class="step__title">03/ Mezclado</h3>
+            <p class="step__text">El vidrio se combina con cemento y pigmentos para crear la mezcla de terrazo, dando lugar a distintas combinaciones de colores y texturas.</p>
+          </li>
+          <li class="step">
+            <picture class="step__img">
+              <source type="image/avif" srcset="assets/img/proceso-04-moldeado.avif">
+              <img src="assets/img/proceso-04-moldeado.webp" width="390" height="260" alt="Mezcla de terrazo dentro de un molde circular." loading="lazy" decoding="async">
+            </picture>
+            <h3 class="step__title">04/ Moldeado</h3>
+            <p class="step__text">La mezcla de terrazo se coloca en moldes que determinan la forma y dimensiones de cada pieza.</p>
+          </li>
+          <li class="step">
+            <picture class="step__img">
+              <source type="image/avif" srcset="assets/img/proceso-05-pulido.avif">
+              <img src="assets/img/proceso-05-pulido.webp" width="390" height="260" alt="Superficie de terrazo pulida que deja ver los fragmentos de vidrio." loading="lazy" decoding="async">
+            </picture>
+            <h3 class="step__title">05/ Pulido</h3>
+            <p class="step__text">Una vez finalizado el secado, se trabaja la superficie puliéndola para dejarla lisa y uniforme. Este proceso revela los fragmentos de vidrio y destaca las texturas.</p>
+          </li>
+          <li class="step">
+            <picture class="step__img">
+              <source type="image/avif" srcset="assets/img/proceso-06-pieza-terminada.avif">
+              <img src="assets/img/proceso-06-pieza-terminada.webp" width="390" height="260" alt="Pieza circular de terrazo terminada." loading="lazy" decoding="async">
+            </picture>
+            <h3 class="step__title">06/ Pieza terminada</h3>
+            <p class="step__text">Después del pulido, cada pieza está lista para convertirse en parte de un espacio, con texturas y combinaciones propias.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 05 COLECCIÓN -->
+    <section class="section coleccion" id="coleccion" aria-labelledby="coleccion-titulo">
+      <div class="container">
+        <p class="label">05/ Colección</p>
+        <h2 class="h2 h2--center" id="coleccion-titulo">Descubrí nuestro universo de posibilidades.</h2>
+      </div>
+      <div class="carousel" role="region" aria-roledescription="carrusel" aria-label="Piezas de la colección">
+        <ul class="carousel__track" id="carousel-track" tabindex="0">
+          <li class="carousel__item"><picture><source type="image/avif" srcset="assets/img/coleccion-01.avif"><img src="assets/img/coleccion-01.webp" width="419" height="315" alt="Posavasos de terrazo gris en su soporte de hierro, junto a un bowl con limones." loading="lazy" decoding="async"></picture></li>
+          <li class="carousel__item"><picture><source type="image/avif" srcset="assets/img/coleccion-02.avif"><img src="assets/img/coleccion-02.webp" width="420" height="315" alt="Estantes de terrazo con soportes de hierro sobre un aparador de madera." loading="lazy" decoding="async"></picture></li>
+          <li class="carousel__item"><picture><source type="image/avif" srcset="assets/img/coleccion-03.avif"><img src="assets/img/coleccion-03.webp" width="420" height="315" alt="Mesa de comedor redonda de terrazo oscuro con sillas tapizadas." loading="lazy" decoding="async"></picture></li>
+          <li class="carousel__item"><picture><source type="image/avif" srcset="assets/img/coleccion-04.avif"><img src="assets/img/coleccion-04.webp" width="442" height="315" alt="Escritorio con un estante de terrazo y soportes de hierro negro." loading="lazy" decoding="async"></picture></li>
+          <li class="carousel__item"><picture><source type="image/avif" srcset="assets/img/coleccion-05.avif"><img src="assets/img/coleccion-05.webp" width="419" height="315" alt="Reloj de pared de terrazo claro." loading="lazy" decoding="async"></picture></li>
+          <li class="carousel__item"><picture><source type="image/avif" srcset="assets/img/coleccion-06.avif"><img src="assets/img/coleccion-06.webp" width="420" height="315" alt="Aparador de madera con una planta y objetos decorativos." loading="lazy" decoding="async"></picture></li>
+          <li class="carousel__item"><picture><source type="image/avif" srcset="assets/img/coleccion-07.avif"><img src="assets/img/coleccion-07.webp" width="419" height="315" alt="Posafuentes de terrazo oscuro sobre una mesa de madera." loading="lazy" decoding="async"></picture></li>
+          <li class="carousel__item"><picture><source type="image/avif" srcset="assets/img/coleccion-08.avif"><img src="assets/img/coleccion-08.webp" width="410" height="315" alt="Cocina con revestimiento de mosaicos de terrazo verde." loading="lazy" decoding="async"></picture></li>
+        </ul>
+      </div>
+      <div class="container">
+        <div class="carousel__nav">
+          <button class="carousel__btn" type="button" data-dir="-1" aria-controls="carousel-track" aria-label="Ver imagen anterior" aria-disabled="true">
+            <svg viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-caret-left"/></svg>
+          </button>
+          <button class="carousel__btn" type="button" data-dir="1" aria-controls="carousel-track" aria-label="Ver imagen siguiente" aria-disabled="false">
+            <svg viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-caret-right"/></svg>
+          </button>
+        </div>
+        <div class="coleccion__ctas">
+          <a class="btn btn--slate" href="https://drive.google.com/drive/folders/1no4nsXpGVNFoUQBd1HFVsoFDDkeTTlSS" target="_blank" rel="noopener noreferrer">Explorar catálogo<svg class="i-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg><span class="sr-only"> (se abre en una pestaña nueva)</span></a>
+          <a class="btn btn--outline" href="https://www.bruta.com.ar/" target="_blank" rel="noopener noreferrer">Visitar tienda online<svg class="i-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg><span class="sr-only"> (se abre en una pestaña nueva)</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 NOSOTROS -->
+    <section class="section nosotros" id="nosotros" aria-labelledby="nosotros-titulo">
+      <div class="container">
+        <p class="label">06/ Nosotros</p>
+        <div class="nosotros__head">
+          <h2 class="display display--md" id="nosotros-titulo"><span class="nosotros__line">Bruta nace de mirar</span> <span class="nosotros__line">el <em>material</em> antes</span> <span class="nosotros__line">que el objeto.</span></h2>
+          <div class="nosotros__logo" aria-hidden="true">
+            <svg class="nosotros__mark" viewBox="0 0 128 168" focusable="false"><use href="#i-mark"/></svg>
+            <svg class="nosotros__word" viewBox="0 0 981 185" focusable="false"><use href="#i-wordmark"/></svg>
+          </div>
+        </div>
+        <div class="nosotros__cols">
+          <p>Del vidrio que otros descartan, aparecen fragmentos con historia, textura y peso. En lugar de desaparecer como residuo, esos fragmentos se transforman en terrazo y vuelven a ocupar un lugar en el mundo como objetos sólidos y duraderos.</p>
+          <p>Creemos en una belleza honesta. Las piezas no esconden su origen: el vidrio, el cemento y el hierro se muestran tal como son. Las texturas, los bordes y las imperfecciones forman parte del lenguaje. Cada objeto revela el proceso que lo hizo posible.</p>
+          <p>Diseñamos desde la materia y para el tiempo. No buscamos producir mucho, sino producir bien: objetos simples, resistentes y atemporales, pensados para acompañar los espacios durante años. Piezas que no responden a la velocidad de las modas, sino a la lógica de la permanencia.</p>
+        </div>
+      </div>
+      <picture class="nosotros__franja">
+        <source type="image/avif" srcset="assets/img/nosotros-franja.avif">
+        <img src="assets/img/nosotros-franja.webp" width="1440" height="216" alt="Detalle del canto de una mesa de terrazo claro con fragmentos de vidrio verde." loading="lazy" decoding="async">
+      </picture>
+    </section>
+
+    <!-- 07 CONTACTO -->
+    <section class="section contacto" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="container">
+        <p class="label label--light">07/ Contacto</p>
+        <div class="contacto__grid">
+          <h2 class="contacto__title" id="contacto-titulo"><img src="assets/logo/contacto-titulo.svg" width="428" height="458" alt="Hay algo que podemos crear juntos." loading="lazy" decoding="async"></h2>
+          <div class="contacto__body">
+            <p class="contacto__text">Cada espacio tiene sus necesidades. Contanos qué imaginás y pensamos una pieza a medida.</p>
+            <a class="btn btn--terra btn--wa" href="https://wa.me/5493513428616?text=Hola%20Bruta%20lab.%21%20Quiero%20contarles%20sobre%20mi%20proyecto." target="_blank" rel="noopener noreferrer"><svg class="i-wa" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>Hablemos de tu proyecto<span class="sr-only"> (abre WhatsApp en una pestaña nueva)</span></a>
+            <p class="contacto__follow">Seguinos para más novedades:</p>
+            <ul class="social">
+              <li><a class="social__link" href="https://www.instagram.com/brutalaboratorio/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Bruta lab. (se abre en una pestaña nueva)"><svg viewBox="0 0 256 256" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <a class="footer__logo" href="#inicio" aria-label="Bruta lab. — Volver al inicio">
+          <svg viewBox="0 0 981 185" aria-hidden="true" focusable="false"><use href="#i-wordmark"/></svg>
+        </a>
+        <div class="footer__item">
+          <p class="footer__label">Ubicación</p>
+          <p class="footer__value">Córdoba, Argentina</p>
+        </div>
+        <div class="footer__item">
+          <p class="footer__label">Correo</p>
+          <a class="footer__value footer__mail" href="mailto:brutalaboratorio@gmail.com">brutalaboratorio@gmail.com</a>
+        </div>
+      </div>
+      <p class="footer__copy">© 2026 Bruta Lab</p>
+    </div>
+  </footer>
+</body>
+</html>
