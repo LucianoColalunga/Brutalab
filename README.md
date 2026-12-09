@@ -4,6 +4,8 @@ Landing de **Bruta lab.**: mobiliario y objetos de terrazo, vidrio y hierro hech
 
 Sitio estático (HTML, CSS y JavaScript sin dependencias ni paso de build), pensado para cargar rápido en el celular al escanear un QR.
 
+**Sitio publicado:** https://brutalab.vercel.app
+
 ## Secciones
 
 1. Hábitat
