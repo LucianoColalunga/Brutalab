@@ -9,7 +9,7 @@ Sitio estático (HTML, CSS y JavaScript sin dependencias ni paso de build), pens
 ## Secciones
 
 1. Hábitat
-2. Configurador: elegís la pieza, el terrazo y el hierro, y el pedido se arma en un mensaje de WhatsApp
+2. Configurador: elegís la pieza, el terrazo y el hierro; "Comprar mi diseño" lleva a la tienda online
 3. Material: Tiza, Basalto, Pórfido, Musgo y Terracota
 4. Proceso: del vidrio reciclado a la pieza terminada
 5. Colección: carrusel, catálogo y tienda online

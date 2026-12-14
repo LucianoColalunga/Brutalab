@@ -59,7 +59,6 @@
   };
   const MATERIALES = { tiza: 'Tiza', basalto: 'Basalto', terracota: 'Terracota', porfido: 'Pórfido', musgo: 'Musgo' };
   const HIERROS = { blanco: 'Blanco', negro: 'Negro', bordo: 'Bordó' };
-  const WHATSAPP = 'https://wa.me/5493513428616';
 
   const form = $('#configurador-form');
   if (form) {
@@ -67,7 +66,6 @@
     const materialName = $('#material-nombre');
     const hierroName = $('#hierro-nombre');
     const grupoHierro = $('#grupo-hierro');
-    const buy = $('#config-comprar');
     const status = $('#config-estado');
     const radios = (name) => $$(`input[name="${name}"]`, form);
     const checked = (name) => {
@@ -165,8 +163,6 @@
       if (typeof img.decode === 'function') img.decode().then(activar, activar);
       else img.addEventListener('load', activar, { once: true });
 
-      const mensaje = `Hola Bruta lab.! Quiero comprar mi diseño: ${texto}.`;
-      buy.href = `${WHATSAPP}?text=${encodeURIComponent(mensaje)}`;
       if (anunciar && status) status.textContent = `${texto}.`;
     };
 
@@ -222,39 +218,38 @@
   }
 
   /* ------------------------------------------------------------------
-     Carrusel de la colección (avanza de a una imagen)
+     Carrusel de la colección
+     Se recorre deslizando (táctil y trackpad), con el teclado o
+     arrastrando con el mouse.
      ------------------------------------------------------------------ */
   const track = $('#carousel-track');
   if (track) {
-    const [prev, next] = $$('.carousel__btn');
-    const items = Array.from(track.children);
-
-    const paso = () => (items.length > 1 ? items[1].offsetLeft - items[0].offsetLeft : track.clientWidth);
-    const actualizar = () => {
-      const max = track.scrollWidth - track.clientWidth;
-      const ultimo = items[items.length - 1];
-      const finUltimo = ultimo ? ultimo.offsetLeft + ultimo.offsetWidth - track.scrollLeft : 0;
-      const enInicio = track.scrollLeft <= 4;
-      const enFin = track.scrollLeft >= max - 4 || finUltimo <= track.clientWidth + 1;
-      prev.setAttribute('aria-disabled', String(enInicio));
-      next.setAttribute('aria-disabled', String(enFin));
+    let arrastre = null;
+    const soltar = () => {
+      if (!arrastre) return;
+      arrastre = null;
+      track.classList.remove('is-dragging');
     };
-    const mover = (dir) => {
-      const disabled = (dir < 0 ? prev : next).getAttribute('aria-disabled') === 'true';
-      if (disabled) return;
-      track.scrollBy({ left: dir * paso(), behavior: reduceMotion.matches ? 'auto' : 'smooth' });
-    };
-
-    prev.addEventListener('click', () => mover(-1));
-    next.addEventListener('click', () => mover(1));
-
-    let ticking = false;
-    track.addEventListener('scroll', () => {
-      if (ticking) return;
-      ticking = true;
-      requestAnimationFrame(() => { actualizar(); ticking = false; });
-    }, { passive: true });
-    window.addEventListener('resize', actualizar, { passive: true });
+    track.addEventListener('pointerdown', (e) => {
+      if (e.pointerType !== 'mouse' || e.button !== 0) return;
+      arrastre = { id: e.pointerId, x: e.clientX, inicio: track.scrollLeft, activo: false };
+    });
+    track.addEventListener('pointermove', (e) => {
+      if (!arrastre || e.pointerId !== arrastre.id) return;
+      if (!(e.buttons & 1)) { soltar(); return; }
+      const dx = e.clientX - arrastre.x;
+      if (!arrastre.activo) {
+        if (Math.abs(dx) < 5) return;
+        arrastre.activo = true;
+        track.setPointerCapture(e.pointerId);
+        track.classList.add('is-dragging');
+      }
+      track.scrollLeft = arrastre.inicio - dx;
+    });
+    track.addEventListener('pointerup', soltar);
+    track.addEventListener('pointercancel', soltar);
+    track.addEventListener('lostpointercapture', soltar);
+    track.addEventListener('dragstart', (e) => e.preventDefault());
 
     // Las imágenes fuera de pantalla (a la derecha) se cargan apenas el carrusel se acerca
     if ('IntersectionObserver' in window) {
@@ -266,7 +261,5 @@
       }, { rootMargin: '600px 0px' });
       io.observe(track);
     }
-
-    actualizar();
   }
 })();
