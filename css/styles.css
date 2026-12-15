@@ -323,13 +323,12 @@ em { font-style: normal; }
 }
 .hero__inner { position: relative; display: flex; flex-direction: column; }
 .hero__title { padding-top: 40px; }
-/* El logo va por encima de la imagen: ninguna hoja puede tapar sus letras */
+/* Como en Figma: la imagen (mesa y planta) va por encima del logo */
 .hero__wordmark {
   position: relative;
-  z-index: 3;
+  z-index: 1;
   width: 100%;
   height: auto;
-  margin-left: -1px;
   color: var(--ink);
 }
 /* La imagen va debajo del logo, a sangre en mobile; las hojas llegan justo al logo */
@@ -710,8 +709,7 @@ em { font-style: normal; }
 .display--md { font-size: clamp(38px, 10.4vw, 52px); color: var(--ink-soft); }
 .display--md em { color: var(--terra); }
 .nosotros__logo { color: var(--ink); width: 76px; }
-.nosotros__mark { width: 100%; height: auto; }
-.nosotros__word { width: 95.5%; height: auto; margin-top: 3%; }
+.nosotros__logo svg { width: 100%; height: auto; }
 .nosotros__cols {
   display: grid;
   gap: 18px;
@@ -877,20 +875,21 @@ em { font-style: normal; }
   .link-arrow { font-size: max(18px, calc(22 * var(--u))); line-height: calc(26 * var(--u)); min-height: 0; }
 
   /* Hero */
-  /* Logo a su tamaño de diseño; la imagen sube hasta que las hojas tocan apenas el punto de "lab." */
-  .hero { min-height: calc(868 * var(--u)); padding-bottom: 0; overflow: visible; }
-  .hero__title { padding-top: calc(120 * var(--u)); }
-  .hero__wordmark { width: calc(981 * var(--u)); margin-left: calc(-2 * var(--u)); }
+  /* Posiciones del diseño en Figma (1440): logo en 80,154 de 979 × 185; imagen en 645,241 de 795 × 596,
+     con las hojas de la planta sobre el punto de "lab." */
+  .hero { min-height: calc(837 * var(--u)); padding-bottom: 0; overflow: visible; }
+  .hero__title { padding-top: calc(154 * var(--u)); }
+  .hero__wordmark { width: calc(979 * var(--u)); }
   .hero__media {
     position: absolute;
-    top: calc(272 * var(--u));
+    top: calc(241 * var(--u));
     right: 0;
     width: calc(795 * var(--u));
     max-width: none;
     margin: 0;
   }
   .hero__copy { width: calc(470 * var(--u)); min-width: 380px; padding-left: calc(3 * var(--u)); }
-  .hero__tagline { margin-top: calc(150 * var(--u)); font-size: calc(40.4 * var(--u)); line-height: calc(48 * var(--u)); }
+  .hero__tagline { margin-top: calc(102 * var(--u)); font-size: calc(40.4 * var(--u)); line-height: calc(48 * var(--u)); }
   .hero__materials { margin-top: calc(22 * var(--u)); font-size: max(16px, calc(20 * var(--u))); line-height: 24px; }
   .hero__text { max-width: 360px; margin-top: calc(24 * var(--u)); font-size: 14px; line-height: 20px; }
   .hero__cta { width: 301px; max-width: none; margin-top: calc(84 * var(--u)); }
@@ -999,8 +998,7 @@ em { font-style: normal; }
   .nosotros__head { margin-top: calc(40 * var(--u)); gap: 0; }
   .display--md { font-size: calc(80 * var(--u)); line-height: .9; }
   .nosotros__line { display: block; }
-  .nosotros__logo { width: calc(128 * var(--u)); margin: calc(31 * var(--u)) calc(78 * var(--u)) 0 0; }
-  .nosotros__word { width: calc(122.5 * var(--u)); margin-top: calc(4.7 * var(--u)); }
+  .nosotros__logo { width: calc(128 * var(--u)); margin: calc(31 * var(--u)) calc(65 * var(--u)) 0 0; }
   .nosotros__cols { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: calc(80 * var(--u)); margin-top: calc(78 * var(--u)); }
   .nosotros__cols p { max-width: calc(366 * var(--u)); font-size: 17px; line-height: 27px; }
   .nosotros__franja { margin-top: calc(48 * var(--u)); }
@@ -1020,7 +1018,7 @@ em { font-style: normal; }
   /* Footer */
   .footer { padding: calc(26 * var(--u)) 0 calc(20 * var(--u)); }
   .footer__top { grid-template-columns: minmax(0, 673fr) minmax(0, 360fr) minmax(max-content, 247fr); gap: 0; }
-  .footer__logo { grid-column: auto; width: calc(203 * var(--u)); min-width: 150px; margin: calc(3 * var(--u)) 0 0 calc(-2 * var(--u)); }
+  .footer__logo { grid-column: auto; width: calc(202 * var(--u)); min-width: 150px; margin: calc(3 * var(--u)) 0 0 calc(-2 * var(--u)); }
   .footer__label { font-size: max(16px, calc(20 * var(--u))); }
   .footer__value { margin-top: calc(4.6 * var(--u)); font-size: max(15px, calc(18 * var(--u))); }
   .footer__copy {
