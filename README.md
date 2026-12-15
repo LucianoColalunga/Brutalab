@@ -50,4 +50,5 @@ Después abrí http://localhost:8080 en el navegador.
 
 - Fotografías, logotipo y textos: Bruta lab.
 - Tipografías: [Manrope](https://github.com/sharanda/manrope) y [Space Grotesk](https://github.com/floriankarsten/space-grotesk), bajo SIL Open Font License 1.1.
-- Íconos: [Phosphor Icons](https://phosphoricons.com), bajo licencia MIT.
+- Íconos de Facebook, Instagram y WhatsApp: vectores del diseño de Bruta lab. en Figma (el de WhatsApp es de [Akar Icons](https://akaricons.com), bajo licencia MIT).
+- Resto de los íconos: [Phosphor Icons](https://phosphoricons.com), bajo licencia MIT.

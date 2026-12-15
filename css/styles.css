@@ -323,22 +323,23 @@ em { font-style: normal; }
 }
 .hero__inner { position: relative; display: flex; flex-direction: column; }
 .hero__title { padding-top: 40px; }
+/* El logo va por encima de la imagen: ninguna hoja puede tapar sus letras */
 .hero__wordmark {
   position: relative;
-  z-index: 1;
+  z-index: 3;
   width: 100%;
   height: auto;
   margin-left: -1px;
   color: var(--ink);
 }
-/* La imagen va debajo del logo, a sangre en mobile */
+/* La imagen va debajo del logo, a sangre en mobile; las hojas llegan justo al logo */
 .hero__media {
   position: relative;
   z-index: 2;
   align-self: center;
   width: calc(100% + 2 * var(--gutter));
   max-width: 600px;
-  margin-top: 12px;
+  margin-top: 0;
   pointer-events: none;
 }
 .hero__media img { width: 100%; }
@@ -698,8 +699,8 @@ em { font-style: normal; }
 /* =========================================================================
    06 NOSOTROS
    ========================================================================= */
-/* Sin padding inferior: la franja de imagen llega al sangrado */
-.nosotros { padding-top: 56px; padding-bottom: 0; background: var(--cream); }
+/* La franja de imagen va a sangre a los lados; abajo queda una franja beige antes de Contacto */
+.nosotros { padding-top: 56px; padding-bottom: 56px; background: var(--cream); }
 .nosotros__head {
   display: flex;
   flex-direction: column-reverse;
@@ -741,7 +742,7 @@ em { font-style: normal; }
   color: var(--cream);
 }
 .btn--wa { margin-top: 24px; width: 100%; gap: 10px; }
-.i-wa { width: 26px; height: 26px; flex: none; }
+.i-wa { width: 22px; height: 22px; flex: none; }
 .contacto__follow {
   margin-top: 34px;
   font-weight: 500;
@@ -760,7 +761,8 @@ em { font-style: normal; }
   border-radius: 6px;
   transition: color .2s var(--ease), transform .2s var(--ease);
 }
-.social__link svg { width: 44px; height: 44px; }
+/* Íconos del diseño en Figma, a su tamaño original (36 × 36 y 37 × 36) */
+.social__link svg { width: auto; height: 36px; }
 .social__link:hover { color: var(--terra); }
 .social__link:focus-visible { outline-color: var(--cream); }
 .contacto .btn--terra:focus-visible { outline-color: var(--cream); }
@@ -801,7 +803,7 @@ em { font-style: normal; }
    ========================================================================= */
 @media (min-width: 640px) {
   :root { --gutter: 40px; }
-  .hero__media { align-self: flex-end; width: 92%; max-width: 680px; margin: 16px calc(var(--gutter) * -1) 0 0; }
+  .hero__media { align-self: flex-end; width: 92%; max-width: 680px; margin: 0 calc(var(--gutter) * -1) 0 0; }
   .hero__tagline { font-size: 34px; }
   .hero__cta { width: auto; }
   .habitat__grid { grid-template-columns: 449fr 791fr; gap: 24px; align-items: start; }
@@ -875,13 +877,13 @@ em { font-style: normal; }
   .link-arrow { font-size: max(18px, calc(22 * var(--u))); line-height: calc(26 * var(--u)); min-height: 0; }
 
   /* Hero */
-  /* Logo algo más chico y la imagen debajo, sin taparlo; el texto conserva su altura */
-  .hero { min-height: calc(902 * var(--u)); padding-bottom: 0; overflow: visible; }
+  /* Logo a su tamaño de diseño; la imagen sube hasta que las hojas tocan apenas el punto de "lab." */
+  .hero { min-height: calc(868 * var(--u)); padding-bottom: 0; overflow: visible; }
   .hero__title { padding-top: calc(120 * var(--u)); }
-  .hero__wordmark { width: calc(900 * var(--u)); margin-left: calc(-2 * var(--u)); }
+  .hero__wordmark { width: calc(981 * var(--u)); margin-left: calc(-2 * var(--u)); }
   .hero__media {
     position: absolute;
-    top: calc(306 * var(--u));
+    top: calc(272 * var(--u));
     right: 0;
     width: calc(795 * var(--u));
     max-width: none;
@@ -993,7 +995,7 @@ em { font-style: normal; }
   .coleccion__ctas .btn { padding: 0 8px; min-width: 193px; }
 
   /* Nosotros */
-  .nosotros { padding: calc(76 * var(--u)) 0 0; }
+  .nosotros { padding: calc(76 * var(--u)) 0 calc(82 * var(--u)); }
   .nosotros__head { margin-top: calc(40 * var(--u)); gap: 0; }
   .display--md { font-size: calc(80 * var(--u)); line-height: .9; }
   .nosotros__line { display: block; }
@@ -1011,9 +1013,9 @@ em { font-style: normal; }
   .contacto__body { padding-top: calc(175 * var(--u)); }
   .contacto__text { font-size: calc(24.6 * var(--u)); line-height: calc(29 * var(--u)); max-width: calc(610 * var(--u)); }
   .btn--wa { width: calc(362 * var(--u)); min-width: 300px; margin-top: calc(26 * var(--u)); padding: 0 12px; gap: 9px; }
-  .i-wa { width: 32px; height: 32px; margin: 0 -3px; }
+  .i-wa { width: 26px; height: 26px; }
   .contacto__follow { margin-top: calc(38 * var(--u)); font-size: 18px; }
-  .social { gap: 17px; margin-top: calc(10 * var(--u)); }
+  .social { gap: 15px; margin-top: calc(10 * var(--u)); }
 
   /* Footer */
   .footer { padding: calc(26 * var(--u)) 0 calc(20 * var(--u)); }
